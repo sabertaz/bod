@@ -1,4 +1,4 @@
-import spawn from 'cross-spawn'
+import { spawn, spawnSync } from 'cross-spawn'
 import envinfo from 'envinfo'
 
-export { envinfo, spawn }
+export { envinfo, spawn, spawnSync }

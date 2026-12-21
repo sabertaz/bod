@@ -1,7 +1,7 @@
 import process from 'node:process'
 import { color, printer } from './console.ts'
 import { program, select } from './core.ts'
-import { envinfo, spawn } from './os.ts'
+import { envinfo, spawn, spawnSync } from './os.ts'
 
 const PNPM_USER_AGENT_RE = /pnpm/
 const YARN_USER_AGENT_RE = /yarn/
@@ -19,4 +19,13 @@ function findPackageManager(): string {
   return packageManager
 }
 
-export { color, envinfo, findPackageManager, printer, program, select, spawn }
+export {
+  color,
+  envinfo,
+  findPackageManager,
+  printer,
+  program,
+  select,
+  spawn,
+  spawnSync,
+}

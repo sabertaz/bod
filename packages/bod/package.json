@@ -56,13 +56,13 @@
     "chalk": "^6.0.1",
     "commander": "^15.1.0",
     "consola": "^3.4.2",
-    "cross-spawn": "^7.1.2",
+    "cross-spawn": "^8.0.0",
     "envinfo": "^7.21.0",
     "tslib": "^2.9.1"
   },
   "devDependencies": {
-    "@types/cross-spawn": "^6.0.6",
     "@types/envinfo": "^7.8.4",
+    "@types/node": "^26.6.12",
     "ci-info": "^4.5.0",
     "rimraf": "^6.1.6",
     "type-fest": "^6.0.3"

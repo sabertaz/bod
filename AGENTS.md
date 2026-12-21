@@ -53,7 +53,7 @@ pnpm release       # node scripts/release.ts --push (Lerna conventional commits)
 
 - `console.ts` — re-exports chalk (`color`) and consola (`printer`)
 - `core.ts` — commander `program` singleton + inquirer `select`
-- `os.ts` — `cross-spawn` (`spawn`) and `envinfo`
+- `os.ts` — `cross-spawn` (`spawn`, `spawnSync`) and `envinfo`
 - `index.ts` — barrel export + `findPackageManager()`
 
 **Build scripts** (`scripts/`): `release.ts`, `canary.ts`, `badge.ts` — used in CI for publishing, canary releases, and coverage badges.
@@ -62,6 +62,6 @@ pnpm release       # node scripts/release.ts --push (Lerna conventional commits)
 
 - **Module system:** `"type": "module"` in all packages. Imports use `.js` extensions in TypeScript source.
 - **Linting:** Root `eslint.config.ts` re-exports from `@dg-scripts/eslint-config`. Single quotes, no semicolons, 2-space indent, 80 char width (see `.prettierrc.json`).
-- **Testing:** Vitest with node environment. Tests live in `__tests__/` directories next to source. Tests mock `spawn.sync` and `select` — real scaffold tests only run in CI (`isCI` guard).
+- **Testing:** Vitest with node environment. Tests live in `__tests__/` directories next to source. Tests mock `spawnSync` and `select` — real scaffold tests only run in CI (`isCI` guard).
 - **Versioning:** Lerna fixed mode — all packages share the same version in `lerna.json`. Conventional commits with angular preset.
-- **Dependencies:** `bod` is standalone (no dependency on the config packages). Config packages are devDependencies at the monorepo root.
+- **Dependencies:** `bod` is standalone (no dependency on the config packages). Config packages are devDependencies at the monorepo root. Declare the `@types/*` a package needs in its own `package.json` and list them in its tsconfig `types`: TypeScript 6 only auto-includes `@types/*` when `types` contains `"*"`, so they are otherwise picked up only through imports or `/// <reference>` directives.
