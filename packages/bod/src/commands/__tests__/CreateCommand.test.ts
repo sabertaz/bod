@@ -6,7 +6,6 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import * as utils from '../../utils/index.ts'
 import CreateCommand from '../CreateCommand.ts'
 
-const { spawn } = utils
 const appPath = 'bod-unit-tests'
 
 describe('createCommand', () => {
@@ -29,7 +28,7 @@ describe('createCommand', () => {
       const mockSelect = vi
         .spyOn(utils, 'select')
         .mockImplementation(async () => value)
-      const mockSpawn = vi.spyOn(spawn, 'sync').mockImplementation(() => {
+      const mockSpawn = vi.spyOn(utils, 'spawnSync').mockImplementation(() => {
         return {
           status: 0,
         } as SpawnSyncReturns<NonSharedBuffer>
@@ -66,7 +65,7 @@ describe('createCommand', () => {
       const mockSelect = vi
         .spyOn(utils, 'select')
         .mockImplementation(async () => value)
-      const mockSpawn = vi.spyOn(spawn, 'sync').mockImplementation(() => {
+      const mockSpawn = vi.spyOn(utils, 'spawnSync').mockImplementation(() => {
         return {
           status: 1,
         } as SpawnSyncReturns<NonSharedBuffer>

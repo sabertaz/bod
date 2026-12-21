@@ -1,4 +1,4 @@
-import { findPackageManager, select, spawn } from '../utils/index.ts'
+import { findPackageManager, select, spawnSync } from '../utils/index.ts'
 import BaseCommand from './BaseCommand.ts'
 
 interface Action {
@@ -114,7 +114,7 @@ class CreateCommand extends BaseCommand {
   }
 
   private execute(additionalOptions: string[]): void {
-    const proc = spawn.sync(this.command, [
+    const proc = spawnSync(this.command, [
       ...this.commandArgs,
       ...additionalOptions,
     ], {
@@ -128,7 +128,7 @@ class CreateCommand extends BaseCommand {
     }
 
     this.postCommands.forEach((postCommand) => {
-      const proc = spawn.sync(postCommand.command, postCommand.args, {
+      const proc = spawnSync(postCommand.command, postCommand.args, {
         stdio: 'inherit',
       })
 
