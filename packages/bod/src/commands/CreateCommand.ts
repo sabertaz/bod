@@ -114,7 +114,10 @@ class CreateCommand extends BaseCommand {
   }
 
   private execute(additionalOptions: string[]): void {
-    const proc = spawn.sync(this.command, [...this.commandArgs, ...additionalOptions], {
+    const proc = spawn.sync(this.command, [
+      ...this.commandArgs,
+      ...additionalOptions,
+    ], {
       stdio: 'inherit',
     })
 
