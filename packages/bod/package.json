@@ -52,7 +52,7 @@
     "lint:fix": "eslint --fix ./src"
   },
   "dependencies": {
-    "@inquirer/prompts": "^8.8.2",
+    "@inquirer/prompts": "^10.0.1",
     "chalk": "^4.1.2",
     "commander": "^14.0.3",
     "consola": "^3.4.2",
