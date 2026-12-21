@@ -15,11 +15,11 @@
     "@docusaurus/core": "^3.10.2",
     "@docusaurus/faster": "^3.10.2",
     "@docusaurus/preset-classic": "^3.10.2",
-    "@easyops-cn/docusaurus-search-local": "^0.55.2",
+    "@easyops-cn/docusaurus-search-local": "^0.55.3",
     "clsx": "^2.1.1",
-    "katex": "^0.18.1",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7"
+    "katex": "^0.19.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "^3.10.2",
@@ -27,9 +27,9 @@
     "@docusaurus/tsconfig": "^3.10.2",
     "@docusaurus/types": "^3.10.2",
     "@mdx-js/react": "^3.1.1",
-    "@types/node": "^24.13.3",
-    "eslint": "^10.7.0",
-    "stylelint": "^18.1.0",
+    "@types/node": "^24.19.5",
+    "eslint": "^10.17.0",
+    "stylelint": "^18.2.0",
     "typescript": "^6.0.3"
   },
   "browserslist": {
