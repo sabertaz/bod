@@ -7,7 +7,9 @@ import { isPackageExists } from 'local-pkg'
 const eslintConfigMarkdown = {
   name: '@dg-scripts/markdown/rules',
   files: [GLOB_MARKDOWN_CODE, `${GLOB_MARKDOWN}/**/*.vue`],
-  languageOptions: { parserOptions: { project: false, program: null } },
+  languageOptions: {
+    parserOptions: { project: false, program: null },
+  },
   rules: {
     'react/no-leaked-conditional-rendering': 'off',
   },
@@ -40,7 +42,9 @@ const eslintConfigTestingLibrary = {
     'testing-library/await-async-utils': 'error',
     'testing-library/no-await-sync-events': [
       'error',
-      { eventModules: ['fire-event'] },
+      {
+        eventModules: ['fire-event'],
+      },
     ],
     'testing-library/no-await-sync-queries': 'error',
     'testing-library/no-container': 'error',
