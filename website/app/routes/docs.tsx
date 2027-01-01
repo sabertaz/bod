@@ -7,6 +7,7 @@ import {
   DocsPage,
   DocsTitle,
   MarkdownCopyButton,
+  PageLastUpdate,
   ViewOptionsPopover,
 } from 'fumadocs-ui/layouts/docs/page'
 import { use } from 'react'
@@ -36,6 +37,7 @@ export async function loader({ params }: Route.LoaderArgs) {
     path: page.path,
     title: page.data.title,
     description: page.data.description,
+    lastModified: page.data.lastModified?.toISOString(),
     markdownUrl: `/llms.mdx${page.url}.md`,
     pageTree: await source.serializePageTree(source.getPageTree()),
     imagePath: withBasePath(getPageImageUrl(page).url),
@@ -46,12 +48,14 @@ function Content({
   path,
   title,
   description,
+  lastModified,
   markdownUrl,
   imagePath,
 }: {
   path: string
   title: string
   description?: string
+  lastModified?: string
   markdownUrl: string
   imagePath: string
 }) {
@@ -67,7 +71,13 @@ function Content({
     : `${title} | ${appName}`
 
   return (
-    <DocsPage toc={toc}>
+    <DocsPage
+      toc={toc}
+      footer={{
+        children: lastModified != null
+          && <PageLastUpdate className="mt-4" date={new Date(lastModified)} />,
+      }}
+    >
       <title>{pageTitle}</title>
       <meta name="description" content={description} />
       <meta property="og:image" content={imagePath} />
