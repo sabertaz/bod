@@ -1,14 +1,7 @@
 ---
-author: Sabertaz
-authorTitle: Web Developer
-authorURL: https://github.com/sabertaz
-authorImageURL: https://github.com/sabertaz.png
-sidebar_label: 'ESLint Configuration'
-sidebar_position: 6
-tags: [ESLint]
+title: ESLint Configuration
+description: Shareable ESLint configuration used by Bod CLI and modern TypeScript projects.
 ---
-
-# @dg-scripts/eslint-config
 
 [![Author](https://img.shields.io/badge/author-sabertaz-lightgrey?style=for-the-badge)](https://github.com/sabertaz)
 [![LICENSE](https://img.shields.io/github/license/sabertaz/bod?style=for-the-badge)](https://raw.githubusercontent.com/sabertaz/bod/main/LICENSE)

@@ -1,41 +1,38 @@
 ---
-author: Sabertaz
-authorTitle: Web Developer
-authorURL: https://github.com/sabertaz
-authorImageURL: https://github.com/sabertaz.png
-sidebar_label: 'Bod CLI'
-sidebar_position: 2
-tags: [CLI]
+title: Bod
+description: Boilerplate CLI App — Bod CLI, template, and shared linting configurations.
 ---
-
-# Bod CLI
 
 [![Author](https://img.shields.io/badge/author-sabertaz-lightgrey?style=for-the-badge)](https://github.com/sabertaz)
 [![LICENSE](https://img.shields.io/github/license/sabertaz/bod?style=for-the-badge)](https://raw.githubusercontent.com/sabertaz/bod/main/LICENSE)
-
-[![Node Version](https://img.shields.io/node/v/bod?logo=node.js&style=for-the-badge)](https://www.npmjs.com/package/bod)
-[![NPM Version](https://img.shields.io/npm/v/bod?logo=npm&style=for-the-badge)](https://www.npmjs.com/package/bod)
-[![CDN](https://img.shields.io/npm/v/bod?label=CDN&logo=cloudflare&style=for-the-badge)](https://cdn.jsdelivr.net/npm/bod@latest/)
+[![Node Version](https://img.shields.io/node/v/bod?logo=node.js&style=for-the-badge)](https://github.com/sabertaz/bod)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/sabertaz/bod/ci.yml?branch=main&style=for-the-badge&logo=github)](https://github.com/sabertaz/bod/actions/workflows/ci.yml)
 [![Vitest Coverage](https://img.shields.io/codecov/c/github/sabertaz/bod?logo=codecov&style=for-the-badge)](https://codecov.io/gh/sabertaz/bod)
 
-Boilerplate CLI App - Create a new project with modern tooling.
+[![NPM Version](https://img.shields.io/npm/v/@dg-scripts/eslint-config?label=ESLint&logo=eslint&style=for-the-badge)](https://www.npmjs.com/package/@dg-scripts/eslint-config)
+[![NPM Version](https://img.shields.io/npm/v/@dg-scripts/stylelint-config?label=StyleLint&logo=stylelint&style=for-the-badge)](https://www.npmjs.com/package/@dg-scripts/stylelint-config)
+[![NPM Version](https://img.shields.io/npm/v/bod?label=Bod%20CLI&logo=npm&style=for-the-badge)](https://www.npmjs.com/package/bod)
 
-## Installation
+[**Documentation**](https://tazimi.dev/bod)
+
+## Bod CLI
+
+### Installation
 
 ```bash
 # Global installation
-npm i -g bod
+npm install -g bod
 
 # Local installation
-npm i -D bod
+npm install -D bod
 ```
 
-## Usage
+### Usage
 
 ```bash
 bod create <appName>
+bod info
 ```
 
 ```bash
@@ -53,27 +50,27 @@ Commands:
 ℹ   Run bod <command> --help for detailed usage of given command.
 ```
 
-### `bod create`
+More details on package
+[bod](https://github.com/sabertaz/bod/tree/main/packages/bod).
+
+## Bod Template
+
+The official template for [**Bod CLI**](https://github.com/sabertaz/bod).
+
+### Start with Template
 
 ```bash
-Usage: create|c [options] <appName>
-
-Create a new project
-
-Options:
-  -h, --help  display help for command
+bod create my-app
 ```
 
-### `bod info`
+## Contributing
 
-```bash
-Usage: info|i [options]
+Contributions are greatly appreciated.
+Please fork this repository and open a pull request.
 
-print debugging information about your environment
+## Credits
 
-Options:
-  -h, --help  display help for command
-```
+- [@antfu/eslint-config](https://github.com/antfu/eslint-config).
 
 ## Contact
 
