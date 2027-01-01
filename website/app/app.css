@@ -37,6 +37,13 @@ html {
   scrollbar-gutter: stable;
 }
 
+/* Tailwind preflight makes images block-level, which breaks inline badges. */
+.prose img {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
 html > body[data-scroll-locked] {
   margin-right: 0 !important;
 
