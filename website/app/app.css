@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+@theme {
+  --color-fd-primary: #2e8555;
+}
+
+:root {
+  --hero-grid-bg: #f8f9fa;
+  --hero-grid-line: rgb(0 0 0 / 6%);
+  --hero-grid-glow: rgb(46 133 85 / 8%);
+  --hero-grid-line-width: 1px;
+  --rainbow-color: #121213;
+  --rainbow-color-1: #ef4444;
+  --rainbow-color-2: #f97316;
+  --rainbow-color-3: #eab308;
+  --rainbow-color-4: #22c55e;
+  --rainbow-color-5: #3b82f6;
+  --rainbow-color-6: #a855f7;
+  --hero-button-shade: rgb(18 18 19 / 60%);
+  --hero-button-shade-transparent: rgb(18 18 19 / 0%);
+}
+
+.dark {
+  --hero-grid-bg: #0a0a0a;
+  --hero-grid-line: rgb(255 255 255 / 3%);
+  --hero-grid-glow: rgb(120 119 198 / 15%);
+  --hero-grid-line-width: 2px;
+  --rainbow-color: #fff;
+  --hero-button-shade: rgb(255 255 255 / 60%);
+  --hero-button-shade-transparent: rgb(0 0 0 / 0%);
+  --color-fd-primary: #25c2a0;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Tailwind preflight makes images block-level, which breaks inline badges. */
+.prose img {
+  display: inline-block;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+html > body[data-scroll-locked] {
+  margin-right: 0 !important;
+
+  --removed-body-scroll-bar-size: 0 !important;
+}

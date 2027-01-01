@@ -40,7 +40,7 @@ pnpm release       # node scripts/release.ts --push (Lerna conventional commits)
 - `packages/bod` — The CLI tool (`bod` command). Entry: `bin/bod.js` → `src/bod.ts` (commander setup) → `src/index.ts` (CommandFactory registry)
 - `packages/eslint-config` — Shared ESLint flat config (`@dg-scripts/eslint-config`), extends `@antfu/eslint-config`
 - `packages/stylelint-config` — Shared Stylelint config (`@dg-scripts/stylelint-config`)
-- `website` — Docusaurus docs site
+- `website` — Fumadocs docs site on React Router (SSG, deployed to GitHub Pages under `/bod/`)
 
 **CLI boot flow:**
 

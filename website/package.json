@@ -2,46 +2,43 @@
   "name": "bod-website",
   "version": "6.2.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "build:docs": "docusaurus build && pnpm build:post",
-    "build:post": "cp -R build ../",
-    "clear": "docusaurus clear",
-    "lint": "eslint ./src && stylelint ./src/**/*.css",
-    "lint:fix": "eslint --fix ./src && stylelint --fix ./src/**/*.css",
-    "serve": "docusaurus serve",
-    "dev": "docusaurus start"
+    "build": "react-router build",
+    "build:docs": "pnpm build && pnpm build:post",
+    "build:post": "node scripts/postbuild.ts",
+    "dev": "react-router dev",
+    "lint": "react-router typegen && eslint ./app ./scripts ./react-router.config.ts ./vite.config.ts ./source.config.ts && stylelint \"./app/**/*.css\"",
+    "lint:fix": "react-router typegen && eslint ./app ./scripts ./react-router.config.ts ./vite.config.ts ./source.config.ts --fix && stylelint \"./app/**/*.css\" --fix",
+    "types:check": "react-router typegen && tsc --noEmit"
   },
   "dependencies": {
-    "@docusaurus/core": "^3.10.2",
-    "@docusaurus/faster": "^3.10.2",
-    "@docusaurus/preset-classic": "^3.10.2",
-    "@easyops-cn/docusaurus-search-local": "^0.55.3",
-    "clsx": "^2.1.1",
-    "katex": "^0.19.1",
+    "@react-router/node": "^8.5.3",
+    "cn": "^0.5.2",
+    "fumadocs-core": "17.0.9",
+    "fumadocs-mdx": "16.1.7",
+    "fumadocs-ui": "17.0.9",
+    "isbot": "^5.2.5",
+    "katex": "^0.16.47",
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "react-router": "^8.5.3",
+    "takumi-js": "^2.22.1"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "^3.10.2",
-    "@docusaurus/theme-classic": "^3.10.2",
-    "@docusaurus/tsconfig": "^3.10.2",
-    "@docusaurus/types": "^3.10.2",
-    "@mdx-js/react": "^3.1.1",
+    "@react-router/dev": "^8.5.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/mdx": "^2.0.14",
     "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "eslint": "^10.17.0",
+    "rehype-katex": "^7.0.1",
+    "remark-directive": "^4.0.0",
+    "remark-math": "^6.0.0",
     "stylelint": "^18.2.0",
-    "typescript": "^6.0.3"
-  },
-  "browserslist": {
-    "production": [
-      ">0.5%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.5"
   }
 }

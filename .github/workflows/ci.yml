@@ -148,6 +148,7 @@ jobs:
         with:
           name: docs
           path: build
+          include-hidden-files: true
 
   publish:
     name: Publish
@@ -261,7 +262,7 @@ jobs:
         run: |
           mkdir -p ./build/
           cp -fr badges/* ./build/
-          cp -fr docs/* ./build/
+          cp -fr docs/. ./build/
           cp -fr eslint ./build/
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
