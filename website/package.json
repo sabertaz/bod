@@ -6,7 +6,7 @@
   "scripts": {
     "build": "react-router build",
     "build:docs": "pnpm build && pnpm build:post",
-    "build:post": "node scripts/postbuild.ts",
+    "build:post": "node scripts/post-build.ts",
     "dev": "react-router dev",
     "lint": "react-router typegen && eslint ./app ./scripts ./react-router.config.ts ./vite.config.ts ./source.config.ts && stylelint \"./app/**/*.css\"",
     "lint:fix": "react-router typegen && eslint ./app ./scripts ./react-router.config.ts ./vite.config.ts ./source.config.ts --fix && stylelint \"./app/**/*.css\" --fix",
