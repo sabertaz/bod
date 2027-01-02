@@ -4,6 +4,15 @@
 
 @theme {
   --color-fd-primary: #2e8555;
+  --animate-rainbow: rainbow var(--speed, 2s) infinite linear;
+}
+
+:root {
+  --color-1: oklch(66.2% 0.225 25.9deg);
+  --color-2: oklch(60.4% 0.26 302deg);
+  --color-3: oklch(69.6% 0.165 251deg);
+  --color-4: oklch(80.2% 0.134 225deg);
+  --color-5: oklch(90.7% 0.231 133deg);
 }
 
 .dark {
@@ -25,4 +34,14 @@ html > body[data-scroll-locked] {
   margin-right: 0 !important;
 
   --removed-body-scroll-bar-size: 0 !important;
+}
+
+@keyframes rainbow {
+  0% {
+    background-position: 0%;
+  }
+
+  100% {
+    background-position: 200%;
+  }
 }

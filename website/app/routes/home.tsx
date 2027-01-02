@@ -1,7 +1,6 @@
 import type { Route } from './+types/home'
-import { buttonVariants } from 'fumadocs-ui/components/ui/button'
 import { HomeLayout } from 'fumadocs-ui/layouts/home'
-import { Link } from 'react-router'
+import { RainbowButton } from '@/components/rainbow-button'
 import { cn } from '@/lib/cn'
 import { baseOptions } from '@/lib/layout.shared'
 import { appName, withBasePath } from '@/lib/shared'
@@ -41,15 +40,12 @@ export default function Home() {
             Boilerplate CLI App
           </p>
           <div className="flex items-center justify-center">
-            <Link
-              className={cn(
-                buttonVariants({ variant: 'primary' }),
-                'rounded-full px-7 py-3 text-base font-semibold',
-              )}
+            <RainbowButton
+              className="rounded-full px-7 py-3 text-base"
               to="/docs/intro"
             >
               Getting Started - 5min ⏱️
-            </Link>
+            </RainbowButton>
           </div>
         </div>
       </div>
