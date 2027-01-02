@@ -1,6 +1,8 @@
 import type { Route } from './+types/not-found'
+import { buttonVariants } from 'fumadocs-ui/components/ui/button'
 import { HomeLayout } from 'fumadocs-ui/layouts/home'
 import { Link } from 'react-router'
+import { cn } from '@/lib/cn'
 import { baseOptions } from '@/lib/layout.shared'
 
 export function meta(): Route.MetaDescriptors {
@@ -16,7 +18,10 @@ export default function NotFound() {
         <h1 className="text-xl font-bold mb-2">Not Found</h1>
         <p className="text-fd-muted-foreground mb-4">This page could not be found.</p>
         <Link
-          className="text-sm bg-fd-primary text-fd-primary-foreground rounded-full font-medium px-4 py-2.5"
+          className={cn(
+            buttonVariants({ variant: 'primary' }),
+            'rounded-full px-4 py-2.5',
+          )}
           to="/docs/intro"
         >
           Back to Docs
