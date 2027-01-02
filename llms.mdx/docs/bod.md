@@ -1,0 +1,72 @@
+# Bod CLI (/docs/bod)
+
+[![Author](https://img.shields.io/badge/author-sabertaz-lightgrey?style=for-the-badge)](https://github.com/sabertaz)
+[![LICENSE](https://img.shields.io/github/license/sabertaz/bod?style=for-the-badge)](https://raw.githubusercontent.com/sabertaz/bod/main/LICENSE)
+
+[![Node Version](https://img.shields.io/node/v/bod?logo=node.js&style=for-the-badge)](https://www.npmjs.com/package/bod)
+[![NPM Version](https://img.shields.io/npm/v/bod?logo=npm&style=for-the-badge)](https://www.npmjs.com/package/bod)
+[![CDN](https://img.shields.io/npm/v/bod?label=CDN&logo=cloudflare&style=for-the-badge)](https://cdn.jsdelivr.net/npm/bod@latest/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/sabertaz/bod/ci.yml?branch=main&style=for-the-badge&logo=github)](https://github.com/sabertaz/bod/actions/workflows/ci.yml)
+[![Vitest Coverage](https://img.shields.io/codecov/c/github/sabertaz/bod?logo=codecov&style=for-the-badge)](https://codecov.io/gh/sabertaz/bod)
+
+Boilerplate CLI App - Create a new project with modern tooling.
+
+## Installation [#installation]
+
+```bash
+# Global installation
+npm i -g bod
+
+# Local installation
+npm i -D bod
+```
+
+## Usage [#usage]
+
+```bash
+bod create <appName>
+```
+
+```bash
+Usage: bod <command> [options]
+
+Options:
+  -v, --version     output the version number
+  -h, --help        display help for command
+
+Commands:
+  create|c <appName>  Create a new project
+  info|i              Print debugging information about your environment
+  help [command]      display help for command
+
+ℹ   Run bod <command> --help for detailed usage of given command.
+```
+
+### `bod create` [#bod-create]
+
+```bash
+Usage: create|c [options] <appName>
+
+Create a new project
+
+Options:
+  -h, --help  display help for command
+```
+
+### `bod info` [#bod-info]
+
+```bash
+Usage: info|i [options]
+
+print debugging information about your environment
+
+Options:
+  -h, --help  display help for command
+```
+
+## Contact [#contact]
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sabertaz)
+[![Email](https://img.shields.io/badge/-Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabertazimi@gmail.com)
+[![X](https://img.shields.io/badge/-X.com-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sabertazimi)

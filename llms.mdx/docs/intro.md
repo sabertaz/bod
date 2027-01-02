@@ -1,0 +1,76 @@
+# Bod (/docs/intro)
+
+[![Author](https://img.shields.io/badge/author-sabertaz-lightgrey?style=for-the-badge)](https://github.com/sabertaz)
+[![LICENSE](https://img.shields.io/github/license/sabertaz/bod?style=for-the-badge)](https://raw.githubusercontent.com/sabertaz/bod/main/LICENSE)
+[![Node Version](https://img.shields.io/node/v/bod?logo=node.js&style=for-the-badge)](https://github.com/sabertaz/bod)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/sabertaz/bod/ci.yml?branch=main&style=for-the-badge&logo=github)](https://github.com/sabertaz/bod/actions/workflows/ci.yml)
+[![Vitest Coverage](https://img.shields.io/codecov/c/github/sabertaz/bod?logo=codecov&style=for-the-badge)](https://codecov.io/gh/sabertaz/bod)
+
+[![NPM Version](https://img.shields.io/npm/v/@dg-scripts/eslint-config?label=ESLint&logo=eslint&style=for-the-badge)](https://www.npmjs.com/package/@dg-scripts/eslint-config)
+[![NPM Version](https://img.shields.io/npm/v/@dg-scripts/stylelint-config?label=StyleLint&logo=stylelint&style=for-the-badge)](https://www.npmjs.com/package/@dg-scripts/stylelint-config)
+[![NPM Version](https://img.shields.io/npm/v/bod?label=Bod%20CLI&logo=npm&style=for-the-badge)](https://www.npmjs.com/package/bod)
+
+[**Documentation**](https://tazimi.dev/bod)
+
+## Bod CLI [#bod-cli]
+
+### Installation [#installation]
+
+```bash
+# Global installation
+npm install -g bod
+
+# Local installation
+npm install -D bod
+```
+
+### Usage [#usage]
+
+```bash
+bod create <appName>
+bod info
+```
+
+```bash
+Usage: bod <command> [options]
+
+Options:
+  -v, --version     output the version number
+  -h, --help        display help for command
+
+Commands:
+  create|c <appName>  Create a new project
+  info|i              Print debugging information about your environment
+  help [command]      display help for command
+
+ℹ   Run bod <command> --help for detailed usage of given command.
+```
+
+More details on package
+[bod](https://github.com/sabertaz/bod/tree/main/packages/bod).
+
+## Bod Template [#bod-template]
+
+The official template for [**Bod CLI**](https://github.com/sabertaz/bod).
+
+### Start with Template [#start-with-template]
+
+```bash
+bod create my-app
+```
+
+## Contributing [#contributing]
+
+Contributions are greatly appreciated.
+Please fork this repository and open a pull request.
+
+## Credits [#credits]
+
+- [@antfu/eslint-config](https://github.com/antfu/eslint-config).
+
+## Contact [#contact]
+
+[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sabertaz)
+[![Email](https://img.shields.io/badge/-Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sabertazimi@gmail.com)
+[![X](https://img.shields.io/badge/-X.com-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sabertazimi)

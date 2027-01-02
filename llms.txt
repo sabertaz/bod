@@ -1,0 +1,6 @@
+# Docs
+
+- [Bod](/bod/llms.mdx/docs/intro.md): Boilerplate CLI App — Bod CLI, template, and shared linting configurations.
+- [Bod CLI](/bod/llms.mdx/docs/bod.md): Boilerplate CLI App - Create a new project with modern tooling.
+- [ESLint Configuration](/bod/llms.mdx/docs/eslint-config.md): Shareable ESLint configuration used by Bod CLI and modern TypeScript projects.
+- [StyleLint Configuration](/bod/llms.mdx/docs/stylelint-config.md): Shareable StyleLint configuration used by Bod CLI and modern web projects.
